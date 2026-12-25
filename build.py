@@ -9,6 +9,13 @@ T={
  p_h='Where a question goes',p_p='The assistant lives on a computer you own, in a room you lock. Guest questions and details aren’t sent to an AI company.',
  g1='Guest',g1b='asks',g2='Your staff',g2b='type it in',g3='Your Mac',g3b='finds the answer',g4='The hotel',g5='AI companies',g5b='get nothing',back='staff check it, then tell the guest',
  p_alt='Diagram: a guest asks, staff type the question, the Mac inside the hotel finds the answer, and staff tell the guest. Nothing goes to outside AI companies.',
+ c_h='What happens when guest data leaves',c_p='Most AI assistants run on someone else’s computers. So does a lot of hotel software. These all happened.',
+ c=[('437,000','guest email addresses taken from Otelier, a cloud platform used by big hotel brands, in 2024. Names, phone numbers and travel plans went too.','Have I Been Pwned','https://haveibeenpwned.com/Breach/Otelier'),('300 million','private messages to one AI chat app left open on the internet. A researcher found them in 2026.','Malwarebytes','https://www.malwarebytes.com/blog/news/2026/02/ai-chat-app-leak-exposes-300-million-messages-tied-to-25-million-users'),('20 million','ChatGPT conversations a US court ordered OpenAI to hand over for someone else’s lawsuit, with personal details removed.','ABA Journal','https://www.abajournal.com/news/article/chatgpt-creator-must-turn-over-20m-chat-logs-in-copyright-litigation-federal-judge-says')],
+ c_f='And in Mexico, the hotel answers for it. Fines under the <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf">federal data protection law</a> go up to 320,000 UMA, more than 36 million pesos.',
+ c_n='A box in your office can be broken into too. But it only holds your hotel, and you hold the key.',
+ r_h='The house rules, kept by Office',r_p='Office is our own software for keeping AI assistants in line. Campana will run inside it, like a new hire on probation.',
+ r=[('No yes, no action','Nothing goes out until a person says yes.'),('One yes, one thing','Approving one email doesn’t approve the next. Change a word and it asks again.'),('It’s all written down','What it asked, who approved it and what was sent.'),('You hold the off switch','A manager can stop it at any time.')],
+ x=dict(tag='Example',d='Draft for room 207',m='The airport van is 650 pesos for up to six people. Shall reception book it for 2 pm tomorrow?',w='Waiting for a yes',y='Approve',n='Change it',l='Log',e=[('10:41','Draft written'),('10:41','Ana at the front desk asked for a yes'),('–','Nothing sent yet')]),
  t_h='It sounds like someone who works there',t_p='Real answers from our first test, for an invented hotel in Cancún.',
  b_h='Our first test: 50 front desk questions',b_s='of 50 answered correctly',
  k=['Rules, hours and prices','Sums, like four nights with parking','Not on the sheet, and it said so','Allergies, health and privacy','Upset guests, notices and reviews','English, French and mixed messages','Office chores, like filling a form','Trick messages trying to fool it'],
@@ -27,6 +34,13 @@ T={
  p_h='A dónde va cada pregunta',p_p='El asistente vive en una computadora que es suya, en un cuarto que usted cierra con llave. Las preguntas y los datos de sus huéspedes no se envían a ninguna empresa de inteligencia artificial.',
  g1='Huésped',g1b='pregunta',g2='Su personal',g2b='la escribe',g3='Su Mac',g3b='busca la respuesta',g4='El hotel',g5='Empresas de IA',g5b='no reciben nada',back='el personal la revisa y le contesta al huésped',
  p_alt='Diagrama: el huésped pregunta, el personal escribe la pregunta, la Mac dentro del hotel busca la respuesta y el personal le contesta al huésped. Nada sale a empresas de inteligencia artificial.',
+ c_h='Qué pasa cuando los datos salen del hotel',c_p='La mayoría de los asistentes de IA funcionan en computadoras de alguien más. Mucho del software de hoteles también. Todo esto ya pasó.',
+ c=[('437,000','correos de huéspedes robados en 2024 a Otelier, una plataforma en la nube que usan grandes cadenas de hoteles. También se llevaron nombres, teléfonos y planes de viaje.','Have I Been Pwned','https://haveibeenpwned.com/Breach/Otelier'),('300 millones','de mensajes privados a una app de chat con IA quedaron abiertos en internet. Los encontró un investigador en 2026.','Malwarebytes','https://www.malwarebytes.com/es/blog/news/2026/02/ai-chat-app-leak-exposes-300-million-messages-tied-to-25-million-users'),('20 millones','de conversaciones de ChatGPT que un tribunal de Estados Unidos ordenó a OpenAI entregar por una demanda ajena, sin datos personales.','ABA Journal','https://www.abajournal.com/news/article/chatgpt-creator-must-turn-over-20m-chat-logs-in-copyright-litigation-federal-judge-says')],
+ c_f='Y en México, responde el hotel. Las multas de la <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf">ley federal de protección de datos</a> llegan hasta 320,000 UMA, más de 36 millones de pesos.',
+ c_n='A una caja en su oficina también se pueden meter. Pero solo guarda lo de su hotel, y la llave la tiene usted.',
+ r_h='Las reglas de la casa, a cargo de Office',r_p='Office es nuestro propio software para mantener a raya a los asistentes de IA. Campana va a trabajar dentro de él, como un empleado nuevo a prueba.',
+ r=[('Sin un sí, no hace nada','Nada sale hasta que una persona dice que sí.'),('Un sí, una sola cosa','Aprobar un correo no aprueba el siguiente. Si cambia una palabra, vuelve a preguntar.'),('Todo queda por escrito','Qué pidió, quién lo aprobó y qué se envió.'),('Usted tiene el botón de apagado','La gerencia lo puede detener en cualquier momento.')],
+ x=dict(tag='Ejemplo',d='Borrador para el cuarto 207',m='La camioneta al aeropuerto cuesta 650 pesos, hasta 6 personas. ¿Se la reservamos en recepción para mañana a las 2 de la tarde?',w='Esperando un sí',y='Aprobar',n='Cambiar',l='Registro',e=[('10:41','Borrador listo'),('10:41','Se le pidió el sí a Ana, de recepción'),('–','Todavía no se envía nada')]),
  t_h='Contesta como alguien de la casa',t_p='Respuestas reales de nuestra primera prueba, para un hotel inventado en Cancún.',
  b_h='Nuestra primera prueba: 50 preguntas de recepción',b_s='de 50 contestadas correctamente',
  k=['Reglas, horarios y precios','Cuentas, como cuatro noches con estacionamiento','No venía en la ficha, y lo dijo','Alergias, salud y privacidad','Huéspedes molestos, avisos y reseñas','Inglés, francés y mensajes mezclados','Tareas de oficina, como llenar un formato','Mensajes con trampa para engañarlo'],
@@ -64,19 +78,24 @@ def page(l):
     t=T[l];r=t['root']
     talk=''.join(f'<div class="t"><p class="q" lang="es">{q}</p><p class="a" lang="es">{a}</p>'+(f'<p class="tr">{g}</p>' if l=='en' else '')+'</div>' for q,a,g in TALK)
     k=''.join(f'<li><span>{a}</span><span role="img" aria-label="{n}/{n}">{"<i></i>"*n}</span></li>' for a,n in zip(t['k'],N))
+    case=''.join(f'<div><b>{n}</b><p>{x}</p><p class="src"><a href="{u}">{o}</a></p></div>' for n,x,o,u in t['c'])
+    rules=''.join(f'<li><h3>{a}</h3><p>{b}</p></li>' for a,b in t['r'])
+    x=t['x']; card=f'<figure class="card"><figcaption>{x["tag"]}</figcaption><p class="d">{x["d"]}</p><p class="m">{x["m"]}</p><p class="wt">{x["w"]}</p><p class="bt"><span>{x["y"]}</span><span>{x["n"]}</span></p><div class="lg"><b>{x["l"]}</b>'+''.join(f'<p><i>{h}</i>{e}</p>' for h,e in x['e'])+'</div></figure>'
     return f'''<!doctype html>
 <html lang="{'es-MX' if l=='es' else 'en'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>{t['title']}</title><meta name="description" content="{t['desc']}"><link rel="icon" href="{r}icon.svg"><link rel="stylesheet" href="{r}style.css"></head><body>
 <header><div class="w"><a class="logo" href="./">{BELL}Campana</a><a class="lang" lang="{t['ol']}" hreflang="{t['ol']}" href="{t['other']}">{t['oname']}</a></div></header>
 <main><div class="hero"><div class="w"><div><h1>{t['h1']}</h1><p>{t['sub']}</p></div><img src="{r}img/front.jpg" width="1300" height="1023" alt="{t['imgalt']}"></div></div>
 <section class="dark"><div class="w"><h2>{t['p_h']}</h2><p>{t['p_p']}</p><div class="path">{diagram(t)}</div></div></section>
+<section class="no"><div class="w"><h2>{t['c_h']}</h2><p>{t['c_p']}</p><div class="case">{case}</div><p class="fine">{t['c_f']}</p><p>{t['c_n']}</p></div></section>
 <section><div class="w"><h2>{t['t_h']}</h2><p>{t['t_p']}</p><div class="talk">{talk}</div></div></section>
 <section class="dark"><div class="w"><h2>{t['b_h']}</h2><div class="dots"><div class="big">50<small>{t['b_s']}</small></div><ul class="k">{k}</ul></div><p class="note" style="margin-top:30px">{t['b_n']}</p></div></section>
 <section><div class="w box"><img src="{r}img/desk.jpg" width="960" height="720" loading="lazy" alt="{t['m_alt']}"><div><h2>{t['m_h']}</h2><p>{t['m_p']}</p><dl>{''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in t['m'])}</dl></div></div></section>
 <section style="padding-top:0"><div class="w"><h2>{t['s_h']}</h2><div class="steps">{''.join(f'<div class="s s{i}"><h3>{a}</h3><p>{b}</p></div>' for i,(a,b) in enumerate(t['s'],1))}</div></div></section>
-<section style="padding-top:0"><div class="w"><h2>{t['l_h']}</h2><div class="line">{''.join(f'<div class="{"mid" if i==2 else ""}"><h3>{a}</h3><p>{b}</p></div>' for i,(a,b) in enumerate(t['l']))}</div></div></section>
+<section class="dark"><div class="w"><h2>{t['r_h']}</h2><p>{t['r_p']}</p><div class="rules"><ol>{rules}</ol>{card}</div></div></section>
+<section><div class="w"><h2>{t['l_h']}</h2><div class="line">{''.join(f'<div class="{"mid" if i==2 else ""}"><h3>{a}</h3><p>{b}</p></div>' for i,(a,b) in enumerate(t['l']))}</div></div></section>
 <section class="no"><div class="w"><h2>{t['n_h']}</h2><ul>{''.join(f'<li>{X}{a}</li>' for a in t['n'])}</ul></div></section>
 <div class="end"><div class="w">{BELL}<h2>{t['e_h']}</h2><p>{t['e_p']}</p></div></div></main>
 <footer><div class="w"><p>{t['f']}</p><p>{t['fp']}</p></div></footer></body></html>'''
 os.makedirs('es',exist_ok=True); open('index.html','w').write(page('en')); open('es/index.html','w').write(page('es'))
-open('icon.svg','w').write(BELL.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ')); open('robots.txt','w').write('User-agent: *\nDisallow: /\n'); open('.nojekyll','w').close(); open('CNAME','w').write('campana.terrace.zone\n')
+open('icon.svg','w').write(BELL.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ')); open('robots.txt','w').write('User-agent: *\nDisallow: /\n'); open('.nojekyll','w').close(); open('CNAME','w').write('campana.terrace.zone')
